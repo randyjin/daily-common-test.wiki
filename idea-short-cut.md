@@ -5,8 +5,12 @@
 * [导航和编辑](#nav-and-edit)
 * [最常用](#most-common)
 
+==============
+
 ### most-common
 * CTRL+SHIFT/ALT+SPACE:自动补全
+
+=======
 
 ### nav-and-edit
 * CTRL+SHIFT/ALT+SPACE:自动补全
@@ -86,6 +90,8 @@
 * CTRL+U:父类/接口
 * CTRL+SHIFT+I:查看方法定义
 * CTRL+ALT+H:查看方法调用层次
+
+========
 
 ### DEBUG
 * F8:单步执行
