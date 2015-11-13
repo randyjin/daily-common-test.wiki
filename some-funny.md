@@ -1,0 +1,2 @@
+## 有趣的玩意儿
+* [人体时钟](http://chabudai.sakura.ne.jp/blogparts/honehoneclock/honehone_clock_tr.swf)
