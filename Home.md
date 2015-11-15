@@ -4,3 +4,4 @@
 * [小玩趣](https://github.com/randyjin/daily-common-test/wiki/some-funny)
 * [学习的思考](https://github.com/randyjin/daily-common-test/wiki/thinking)
 * [日常技术小记](https://github.com/randyjin/daily-common-test/wiki/tech-together)
+* [我的待学](https://github.com/randyjin/daily-common-test/wiki/MY-TODO)
