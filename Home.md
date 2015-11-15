@@ -2,4 +2,4 @@
 
 * [idea快捷键](https://github.com/randyjin/daily-common-test/wiki/idea-short-cut)
 * [小玩趣](https://github.com/randyjin/daily-common-test/wiki/some-funny)
-* 
+* [学习的思考](https://github.com/randyjin/daily-common-test/wiki/thinking)
