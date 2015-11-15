@@ -4,6 +4,7 @@
 
 ### SSH原理与运用
 * [远程登录](http://www.ruanyifeng.com/blog/2011/12/ssh_remote_login.html)
+* [远程操作与端口转发](http://www.ruanyifeng.com/blog/2011/12/ssh_port_forwarding.html)
 
 ### linux系统相关
 * [load的解释](http://os.51cto.com/art/200911/164410.htm)
