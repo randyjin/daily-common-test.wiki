@@ -2,5 +2,8 @@
 * [互联网协议入门（一）](http://www.ruanyifeng.com/blog/2012/05/internet_protocol_suite_part_i.html)
 * [互联网协议入门（二）](http://www.ruanyifeng.com/blog/2012/06/internet_protocol_suite_part_ii.html)
 
+### SSH原理与运用
+* [远程登录](http://www.ruanyifeng.com/blog/2011/12/ssh_remote_login.html)
+
 ### linux系统相关
 * [load的解释](http://os.51cto.com/art/200911/164410.htm)
