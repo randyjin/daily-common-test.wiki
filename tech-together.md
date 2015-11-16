@@ -8,3 +8,6 @@
 
 ### linux系统相关
 * [load的解释](http://os.51cto.com/art/200911/164410.htm)
+
+### web
+[浏览器工作原理](http://www.html5rocks.com/zh/tutorials/internals/howbrowserswork/)
