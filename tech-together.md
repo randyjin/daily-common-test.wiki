@@ -11,7 +11,7 @@
 * [使用ssh-keygen免密码登远程机](http://blog.chinaunix.net/uid-26284395-id-2949145.html)
 
 ### web
-[浏览器工作原理](http://www.html5rocks.com/zh/tutorials/internals/howbrowserswork/)
+* [浏览器工作原理](http://www.html5rocks.com/zh/tutorials/internals/howbrowserswork/)
 
 ### 设计模式
-[设计模式形象比喻](http://www.blogjava.net/qcyycom/archive/2012/04/16/374791.html)
+* [设计模式形象比喻](http://www.blogjava.net/qcyycom/archive/2012/04/16/374791.html)
