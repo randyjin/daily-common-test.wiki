@@ -8,7 +8,7 @@
 
 ### linux系统相关
 * [load的解释](http://os.51cto.com/art/200911/164410.htm)
-* [使用ssh-keygen免密码登远程机](http://blog.chinaunix.net/uid-26284395-id-2949145.html)
+* [使用ssh-keygen和ssh-copy-id免密码登远程机](http://blog.chinaunix.net/uid-26284395-id-2949145.html)
 
 ### web
 * [浏览器工作原理](http://www.html5rocks.com/zh/tutorials/internals/howbrowserswork/)
