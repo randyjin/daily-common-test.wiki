@@ -15,3 +15,6 @@
 
 ### 设计模式
 * [设计模式形象比喻](http://www.blogjava.net/qcyycom/archive/2012/04/16/374791.html)
+
+### H5
+* [H5 cache](http://mp.weixin.qq.com/s?__biz=MzA3NTYzODYzMg==&mid=402077566&idx=1&sn=def3337205c3aec5e0fde2476ee03397&scene=0&key=ac89cba618d2d976159e30761eefe9953dc2030a7d72c1872c445a8caaa0f1d3cc4eb416a1c7cfb82651db48d11f3f90&ascene=0&uin=MjAyNzY1NTU%3D)
