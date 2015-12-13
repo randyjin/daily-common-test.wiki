@@ -18,3 +18,6 @@
 
 ### H5
 * [H5 cache](http://mp.weixin.qq.com/s?__biz=MzA3NTYzODYzMg==&mid=402077566&idx=1&sn=def3337205c3aec5e0fde2476ee03397&scene=0&key=ac89cba618d2d976159e30761eefe9953dc2030a7d72c1872c445a8caaa0f1d3cc4eb416a1c7cfb82651db48d11f3f90&ascene=0&uin=MjAyNzY1NTU%3D)
+
+### 演讲
+[余弦：程序员与黑客](http://www.infoq.com/cn/presentations/programmers-and-hackers)
